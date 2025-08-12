@@ -1,0 +1,801 @@
+{
+  "config": "{\"version\":\"5.66\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":{\"visual\":\"1.8.95\",\"report\":\"2.0.95\",\"page\":\"1.3.95\"},\"type\":2},\"customTheme\":{\"name\":\"Bloom\",\"version\":{\"visual\":\"2.1.0\",\"report\":\"2.1.0\",\"page\":\"2.0.0\"},\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"slowDataSourceSettings\":{\"isCrossHighlightingDisabled\":false,\"isSlicerSelectionsButtonEnabled\":false,\"isFilterSelectionsButtonEnabled\":false,\"isFieldWellButtonEnabled\":false,\"isApplyAllButtonEnabled\":false},\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"useEnhancedTooltips\":true,\"pauseQueries\":false,\"filterPaneHiddenInEditMode\":false},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}],\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}",
+  "filters": "[]",
+  "layoutOptimization": 0,
+  "publicCustomVisuals": [
+    "InforiverCharts582F6C55AB6442EF8FA129089285CB47"
+  ],
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "Bloom",
+            "path": "BuiltInThemes/Bloom.json",
+            "type": 201
+          },
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    },
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "Picture19484998259030206.png",
+            "path": "Picture19484998259030206.png",
+            "type": 100
+          },
+          {
+            "name": "Picture74151539219338438.png",
+            "path": "Picture74151539219338438.png",
+            "type": 100
+          },
+          {
+            "name": "aftercare8458696019689114.png",
+            "path": "aftercare8458696019689114.png",
+            "type": 100
+          }
+        ],
+        "name": "RegisteredResources",
+        "type": 1
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{\"objects\":{\"outspace\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}}}],\"displayArea\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Middle'\"}}}}}],\"outspacePane\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"367L\"}}}}}]}}",
+      "displayName": "Executive Dashboard",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 1150.00,
+      "name": "fb56de8647c7c600199b",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"00f7a32fdf8333d34a9e\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.4,\"width\":406.1338289962825,\"x\":122.9089219330855,\"y\":0,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Under Construction to In Production Projects\",\"textStyle\":{\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#000000\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"436e6eb2746e3c28f0ba\"}",
+          "filters": "[]",
+          "height": 78.40,
+          "width": 406.13,
+          "x": 122.91,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"0126dac59ece46a149fd\",\"layouts\":[{\"id\":0,\"position\":{\"height\":46,\"width\":154.47755682026414,\"x\":0,\"y\":0.33333333333325754,\"z\":3000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Target\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"20pt\",\"color\":\"#000000\"}}],\"horizontalTextAlignment\":\"center\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"5D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}}}}]}},\"parentGroupName\":\"cfdfb2f13c5c75695a76\"}",
+          "filters": "[]",
+          "height": 46.00,
+          "width": 154.48,
+          "x": 0.00,
+          "y": 0.33,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"015ffa1cbe1ba23b54c1\",\"layouts\":[{\"id\":0,\"position\":{\"height\":60,\"width\":979.9999999999999,\"x\":0,\"y\":0,\"z\":0,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"parentGroupName\":\"f32adf6f4c9e4652638d\",\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 60.00,
+          "width": 980.00,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"040584f38a8dae91f98c\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.4,\"width\":101.53345724907062,\"x\":16.03159851301115,\"y\":0,\"z\":1000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"CRM inf_project.Pct_Establishment_to_Construction\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Pct_Establishment_to_Construction\"},\"Name\":\"CRM inf_project.Pct_Establishment_to_Construction\",\"NativeReferenceName\":\"Pct_Establishment_to_Construction\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Pct_Establishment_to_Construction\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"preserveWhitespace\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#000000'\"}}}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}]}},\"parentGroupName\":\"443439a7104f2877bddf\"}",
+          "filters": "[]",
+          "height": 78.40,
+          "width": 101.53,
+          "x": 16.03,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"07991e3e09c3b119ba66\",\"layouts\":[{\"id\":0,\"position\":{\"height\":46,\"width\":154,\"x\":0,\"y\":0,\"z\":3000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Target\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"20pt\",\"color\":\"#000000\"}}],\"horizontalTextAlignment\":\"center\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"5D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}}}}]}},\"parentGroupName\":\"0ec1f8c0a2e80a2b252b\"}",
+          "filters": "[]",
+          "height": 46.00,
+          "width": 154.00,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"09f916d9157637022e1f\",\"layouts\":[{\"id\":0,\"position\":{\"height\":46,\"width\":98,\"x\":154,\"y\":0,\"z\":2000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"6\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"20pt\",\"color\":\"#000000\"}}],\"horizontalTextAlignment\":\"center\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"5D\"}}}}}]}},\"parentGroupName\":\"0ec1f8c0a2e80a2b252b\"}",
+          "filters": "[]",
+          "height": 46.00,
+          "width": 98.00,
+          "x": 154.00,
+          "y": 0.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"0c170846344df917db2b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":998,\"y\":120,\"z\":3000,\"width\":575,\"height\":490,\"tabOrder\":11000}}],\"singleVisualGroup\":{\"displayName\":\"grp_project_conversion_rate\",\"groupMode\":0}}",
+          "height": 490.00,
+          "width": 575.00,
+          "x": 998.00,
+          "y": 120.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"0ec1f8c0a2e80a2b252b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1296.2842534021443,\"y\":633.3333333333334,\"z\":21000,\"width\":253.33333333333334,\"height\":46.66666666666667,\"tabOrder\":26000}}],\"singleVisualGroup\":{\"displayName\":\"Group 3\",\"groupMode\":0}}",
+          "height": 46.67,
+          "width": 253.33,
+          "x": 1296.28,
+          "y": 633.33,
+          "z": 21000.00
+        },
+        {
+          "config": "{\"name\":\"13decaa74f85c4884eed\",\"layouts\":[{\"id\":0,\"position\":{\"x\":652.8571428571429,\"y\":58.57142857142858,\"z\":23000,\"width\":48.57142857142858,\"height\":42.85714285714286,\"tabOrder\":14000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Picture19484998259030206.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 42.86,
+          "width": 48.57,
+          "x": 652.86,
+          "y": 58.57,
+          "z": 23000.00
+        },
+        {
+          "config": "{\"name\":\"17eaf8d7b074f3d06a99\",\"layouts\":[{\"id\":0,\"position\":{\"height\":60.43333333333334,\"width\":343.80613850179634,\"x\":108.9671623296158,\"y\":0,\"z\":1000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Average Project Transition\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#ffffff\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0CC54'\"}}}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"966eddff45936bb55480\"}",
+          "filters": "[]",
+          "height": 60.43,
+          "width": 343.81,
+          "x": 108.97,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"1817ace22825e85c35ee\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":698,\"z\":5000,\"width\":970,\"height\":442,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ffffff'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#585454'\"}}}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 442.00,
+          "width": 970.00,
+          "x": 10.00,
+          "y": 698.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"19b5d9e57ed3446eb58d\",\"layouts\":[{\"id\":0,\"position\":{\"height\":74.06129934852683,\"width\":330.6702652161091,\"x\":94.19092403125532,\"y\":0,\"z\":0,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Projects with High \",\"textStyle\":{\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\"}}]},{\"textRuns\":[{\"value\":\"Contribution\",\"textStyle\":{\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"77fa697e54a13ccb7047\"}",
+          "filters": "[]",
+          "height": 74.06,
+          "width": 330.67,
+          "x": 94.19,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"22d81a6d266e14c562b6\",\"layouts\":[{\"id\":0,\"position\":{\"x\":12,\"y\":208,\"z\":4000,\"width\":438,\"height\":404,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"CRM inf_project.QuarterYear_Establishment\",\"active\":true}],\"Y\":[{\"queryRef\":\"CRM inf_project.Investment_BySector_Quarter_2025\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"mes_QuarterYear_Establishment\"},\"Name\":\"CRM inf_project.QuarterYear_Establishment\",\"NativeReferenceName\":\"mes_QuarterYear_Establishment\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"mes_Investment_BySector_Quarter_2025\"},\"Name\":\"CRM inf_project.Investment_BySector_Quarter_2025\",\"NativeReferenceName\":\"mes_Investment_BySector_Quarter_2025\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"mes_Investment_BySector_Quarter_2025\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0CC54'\"}}}}}}}],\"categoryAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"innerPadding\":{\"expr\":{\"Literal\":{\"Value\":\"32L\"}}}}}],\"valueAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"enableBackground\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1000000D\"}}},\"labelPrecision\":{\"expr\":{\"Literal\":{\"Value\":\"2L\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}},\"enableTitleDataLabel\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[{\"name\":\"5478b08ca76825c9954e\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"ExcludeDroppedProjects\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"ExcludeDroppedProjects\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"true\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":1,\"objects\":{}}]",
+          "height": 404.00,
+          "width": 438.00,
+          "x": 12.00,
+          "y": 208.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"26d3ee55bea235a83685\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.4,\"width\":406.1338289962825,\"x\":122.9089219330855,\"y\":0,\"z\":2000,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Under Establishment to Under Construction Projects\",\"textStyle\":{\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#000000\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"443439a7104f2877bddf\"}",
+          "filters": "[]",
+          "height": 78.40,
+          "width": 406.13,
+          "x": 122.91,
+          "y": 0.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"29ddb6df30e9cd0b1aa2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":655.2943766357655,\"y\":639.0920431475186,\"z\":25000,\"width\":48.60700046474084,\"height\":43.2062226353252,\"tabOrder\":16000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Picture19484998259030206.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 43.21,
+          "width": 48.61,
+          "x": 655.29,
+          "y": 639.09,
+          "z": 25000.00
+        },
+        {
+          "config": "{\"name\":\"33935ee330e4d0cce348\",\"layouts\":[{\"id\":0,\"position\":{\"x\":449.4252873563218,\"y\":200.47892720306513,\"z\":18000,\"width\":530.9386973180076,\"height\":337.06896551724134,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Sum(CRM inf_project.inf_InvestmentSizeSAR)\"}],\"Category\":[{\"queryRef\":\"CRM inf_project.inf_SectorName\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"inf_SectorName\"},\"Name\":\"CRM inf_project.inf_SectorName\",\"NativeReferenceName\":\"inf_SectorName\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"inf_InvestmentSizeSAR\"}},\"Function\":0},\"Name\":\"Sum(CRM inf_project.inf_InvestmentSizeSAR)\",\"NativeReferenceName\":\"Sum of inf_InvestmentSizeSAR\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"inf_InvestmentSizeSAR\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"maxMarginFactor\":{\"expr\":{\"Literal\":{\"Value\":\"33L\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"concatenateLabels\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"preferredCategoryWidth\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}}}],\"valueAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"borderShow\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}},\"borderColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ffffff'\"}}}}},\"borderSize\":{\"expr\":{\"Literal\":{\"Value\":\"6D\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1000000D\"}}},\"enableBackground\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"backgroundColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"backgroundTransparency\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}},\"valueCustomFormatString\":{\"expr\":{\"Literal\":{\"Value\":\"'\\\"#,##0.0\\\"'\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[{\"name\":\"f9715e7014e03b5185df\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"inf_DateofobtainingUnderestablishmentlicense\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"inf_DateofobtainingUnderestablishmentlicense\"}},\"Right\":{\"DateSpan\":{\"Expression\":{\"Now\":{}},\"TimeUnit\":3}}}}}]},\"type\":\"RelativeDate\",\"howCreated\":1},{\"name\":\"098b88123b9d741a4b65\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"ExcludeDroppedProjects\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"ExcludeDroppedProjects\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"true\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":1,\"objects\":{}}]",
+          "height": 337.07,
+          "width": 530.94,
+          "x": 449.43,
+          "y": 200.48,
+          "z": 18000.00
+        },
+        {
+          "config": "{\"name\":\"37c59f9e99ce3855eea9\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.4,\"width\":101.53345724907062,\"x\":16.03159851301115,\"y\":0,\"z\":2000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"CRM inf_project.Pct_Construction_to_Production\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Pct_Construction_to_Production\"},\"Name\":\"CRM inf_project.Pct_Construction_to_Production\",\"NativeReferenceName\":\"Pct_Construction_to_Production\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Pct_Construction_to_Production\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"preserveWhitespace\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#000000'\"}}}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}]}},\"parentGroupName\":\"436e6eb2746e3c28f0ba\"}",
+          "filters": "[]",
+          "height": 78.40,
+          "width": 101.53,
+          "x": 16.03,
+          "y": 0.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"436e6eb2746e3c28f0ba\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.63445984660883,\"width\":529.042750929368,\"x\":21.37546468401487,\"y\":305.9944598466088,\"z\":4000,\"tabOrder\":4000}}],\"singleVisualGroup\":{\"displayName\":\"grp_in_prod\",\"groupMode\":0},\"parentGroupName\":\"0c170846344df917db2b\"}",
+          "height": 78.63,
+          "width": 529.04,
+          "x": 21.38,
+          "y": 305.99,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"443439a7104f2877bddf\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.63445984660883,\"width\":529.042750929368,\"x\":21.37546468401487,\"y\":207.99445984660883,\"z\":3000,\"tabOrder\":3000}}],\"singleVisualGroup\":{\"displayName\":\"grp_under_con\",\"groupMode\":0},\"parentGroupName\":\"0c170846344df917db2b\"}",
+          "height": 78.63,
+          "width": 529.04,
+          "x": 21.38,
+          "y": 207.99,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"48acbe7c4446ac372583\",\"layouts\":[{\"id\":0,\"position\":{\"height\":60,\"width\":325,\"x\":99.33333333333326,\"y\":0,\"z\":1000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Contribution at NIDC Level\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#ffffff\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"c9dafd199268b964cdfb\"}",
+          "filters": "[]",
+          "height": 60.00,
+          "width": 325.00,
+          "x": 99.33,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"4a3dc5825c1b5388aa67\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1292.5861605068121,\"y\":54.007778294156495,\"z\":24000,\"width\":48.60700046474084,\"height\":43.2062226353252,\"tabOrder\":15000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Picture19484998259030206.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 43.21,
+          "width": 48.61,
+          "x": 1292.59,
+          "y": 54.01,
+          "z": 24000.00
+        },
+        {
+          "config": "{\"name\":\"4a4958c409e53f6d5087\",\"layouts\":[{\"id\":0,\"position\":{\"height\":46,\"width\":98.70034869968252,\"x\":153.29965130031746,\"y\":0,\"z\":2000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"66%\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"20pt\",\"color\":\"#000000\"}}],\"horizontalTextAlignment\":\"center\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"5D\"}}}}}]}},\"parentGroupName\":\"cfdfb2f13c5c75695a76\"}",
+          "filters": "[]",
+          "height": 46.00,
+          "width": 98.70,
+          "x": 153.30,
+          "y": 0.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"4e7c0b049367a3741967\",\"layouts\":[{\"id\":0,\"position\":{\"height\":60,\"width\":979.9999999999999,\"x\":0,\"y\":0,\"z\":0,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0CC54'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"parentGroupName\":\"6e0edb0362d2668d2498\",\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 60.00,
+          "width": 980.00,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"4f0405d6230e3aebeb3d\",\"layouts\":[{\"id\":0,\"position\":{\"height\":53.51173878205128,\"width\":320.6319702602231,\"x\":4.275092936802975,\"y\":2.544471153846146,\"z\":1000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Project Conversion Rate\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"20pt\",\"color\":\"#000000\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"98af6dfd402c5b0d61ca\"}",
+          "filters": "[]",
+          "height": 53.51,
+          "width": 320.63,
+          "x": 4.28,
+          "y": 2.54,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"4fb19fd1c38963bb6d77\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.63445984660883,\"width\":529.042750929368,\"x\":21.37546468401487,\"y\":109.99445984660882,\"z\":2000,\"tabOrder\":2000}}],\"singleVisualGroup\":{\"displayName\":\"grp_under_est\",\"groupMode\":0},\"parentGroupName\":\"0c170846344df917db2b\"}",
+          "height": 78.63,
+          "width": 529.04,
+          "x": 21.38,
+          "y": 109.99,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"4ff02fe35a1dcbf06f42\",\"layouts\":[{\"id\":0,\"position\":{\"height\":60,\"width\":351.69379738919724,\"x\":0,\"y\":0,\"z\":1000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Conference Organized by NIDC\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#ffffff\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"5D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"5D\"}}}}}]}},\"parentGroupName\":\"6f5eeab6faa563800d9d\"}",
+          "filters": "[]",
+          "height": 60.00,
+          "width": 351.69,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"505fc58b3d46dfea68c2\",\"layouts\":[{\"id\":0,\"position\":{\"height\":83.33333333333334,\"width\":472.04151177199503,\"x\":1.7812887236679058,\"y\":0,\"z\":1000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Conference Organized by \",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#000000\"}}]},{\"textRuns\":[{\"value\":\"the Center\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#000000\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"a774aa2406777d72da02\"}",
+          "filters": "[]",
+          "height": 83.33,
+          "width": 472.04,
+          "x": 1.78,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"524f7088e0b8b170b2d9\",\"layouts\":[{\"id\":0,\"position\":{\"height\":65.17394342670362,\"width\":98.56598942677364,\"x\":0,\"y\":0,\"z\":1000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"FormattedProject.Projects_With_6_Services\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Projects_With_6Plus_Services\"},\"Name\":\"FormattedProject.Projects_With_6_Services\",\"NativeReferenceName\":\"Projects_With_6Plus_Services\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Projects_With_6Plus_Services\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"25D\"}}},\"preserveWhitespace\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#252423'\"}}}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}]}},\"parentGroupName\":\"77fa697e54a13ccb7047\"}",
+          "filters": "[]",
+          "height": 65.17,
+          "width": 98.57,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"540c450428458b2e2aba\",\"layouts\":[{\"id\":0,\"position\":{\"height\":46.33333333333326,\"width\":252,\"x\":656,\"y\":6.3333333333332575,\"z\":22007,\"tabOrder\":2000}}],\"singleVisualGroup\":{\"displayName\":\"Group 4\",\"groupMode\":0},\"parentGroupName\":\"f32adf6f4c9e4652638d\"}",
+          "height": 46.33,
+          "width": 252.00,
+          "x": 656.00,
+          "y": 6.33,
+          "z": 22007.00
+        },
+        {
+          "config": "{\"name\":\"5d8ef7e9b051f0bc5155\",\"layouts\":[{\"id\":0,\"position\":{\"x\":37.805444805909545,\"y\":144.02074211775064,\"z\":8000,\"width\":356.45133674143284,\"height\":55.80803757062838,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Quarterly Investment Achieved\",\"textStyle\":{\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#000000\"}}],\"horizontalTextAlignment\":\"center\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 55.81,
+          "width": 356.45,
+          "x": 37.81,
+          "y": 144.02,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"634057d6bf64b951262e\",\"layouts\":[{\"id\":0,\"position\":{\"height\":46,\"width\":98,\"x\":154,\"y\":0,\"z\":2000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"19%\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"20pt\",\"color\":\"#000000\"}}],\"horizontalTextAlignment\":\"center\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"5D\"}}}}}]}},\"parentGroupName\":\"85dd39ac255f78ea7942\"}",
+          "filters": "[]",
+          "height": 46.00,
+          "width": 98.00,
+          "x": 154.00,
+          "y": 0.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"652bbf5e8ae887598b66\",\"layouts\":[{\"id\":0,\"position\":{\"height\":46,\"width\":154,\"x\":0,\"y\":0,\"z\":3000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Target\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"20pt\",\"color\":\"#000000\"}}],\"horizontalTextAlignment\":\"center\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"5D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"85dd39ac255f78ea7942\"}",
+          "filters": "[]",
+          "height": 46.00,
+          "width": 154.00,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"6c8c207448dfc9531424\",\"layouts\":[{\"id\":0,\"position\":{\"height\":60,\"width\":299.22716907280824,\"x\":122.43949759385848,\"y\":0,\"z\":1000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Mn  \",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"20pt\",\"color\":\"#000000\"}},{\"value\":\"Investments Achieved\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#ffffff\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"963103689b760c0e8163\"}",
+          "filters": "[]",
+          "height": 60.00,
+          "width": 299.23,
+          "x": 122.44,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"6e0edb0362d2668d2498\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":50,\"z\":12000,\"width\":979.9999999999999,\"height\":60,\"tabOrder\":23000}}],\"singleVisualGroup\":{\"displayName\":\"Group 2\",\"groupMode\":0}}",
+          "height": 60.00,
+          "width": 980.00,
+          "x": 0.00,
+          "y": 50.00,
+          "z": 12000.00
+        },
+        {
+          "config": "{\"name\":\"6ec824b8fd74f9d34416\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.4,\"width\":529.042750929368,\"x\":0,\"y\":0.23445984660882233,\"z\":0,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}},\"roundEdge\":{\"expr\":{\"Literal\":{\"Value\":\"10L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"95D\"}}},\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ffffff'\"}}}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ffffff'\"}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"parentGroupName\":\"436e6eb2746e3c28f0ba\",\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 78.40,
+          "width": 529.04,
+          "x": 0.00,
+          "y": 0.23,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"6f5eeab6faa563800d9d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1162.9622026108027,\"y\":1060,\"z\":29000,\"width\":351.69379738919724,\"height\":60,\"tabOrder\":30000}}],\"singleVisualGroup\":{\"displayName\":\"grp_avg_conversion\",\"groupMode\":0}}",
+          "height": 60.00,
+          "width": 351.69,
+          "x": 1162.96,
+          "y": 1060.00,
+          "z": 29000.00
+        },
+        {
+          "config": "{\"name\":\"71452cbb41d09c674d1f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":14.099966772476677,\"y\":772.3112296064379,\"z\":7000,\"width\":424.8611892473644,\"height\":234.0337059413448,\"tabOrder\":27000}}],\"singleVisualGroup\":{\"displayName\":\"Group 9\",\"groupMode\":0}}",
+          "height": 234.03,
+          "width": 424.86,
+          "x": 14.10,
+          "y": 772.31,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"77fa697e54a13ccb7047\",\"layouts\":[{\"id\":0,\"position\":{\"height\":74.06129934852683,\"width\":424.8611892473644,\"x\":0,\"y\":159.97240659281798,\"z\":2000,\"tabOrder\":2000}}],\"singleVisualGroup\":{\"displayName\":\"Group 7\",\"groupMode\":0},\"parentGroupName\":\"71452cbb41d09c674d1f\"}",
+          "height": 74.06,
+          "width": 424.86,
+          "x": 0.00,
+          "y": 159.97,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"803ffe310ec1f0c3d2e8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":51.42857142857143,\"z\":27000,\"width\":74.28571428571429,\"height\":60.00000000000001,\"tabOrder\":18000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Picture74151539219338438.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 60.00,
+          "width": 74.29,
+          "x": 0.00,
+          "y": 51.43,
+          "z": 27000.00
+        },
+        {
+          "config": "{\"name\":\"838a912286ed009e68c0\",\"layouts\":[{\"id\":0,\"position\":{\"height\":58,\"width\":575,\"x\":0,\"y\":0,\"z\":0,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"parentGroupName\":\"98af6dfd402c5b0d61ca\",\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 58.00,
+          "width": 575.00,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"838fbdaf6b18ccc1b21c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":0,\"z\":3000,\"width\":154,\"height\":46,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Target\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"20pt\",\"color\":\"#000000\"}}],\"horizontalTextAlignment\":\"center\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"5D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"faa6f9de80c8ac90f8da\"}",
+          "filters": "[]",
+          "height": 46.00,
+          "width": 154.00,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"85dd39ac255f78ea7942\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1296.1571985344474,\"y\":52.12240898223235,\"z\":20000,\"width\":252,\"height\":46,\"tabOrder\":25000}}],\"singleVisualGroup\":{\"displayName\":\"Group 3\",\"groupMode\":0}}",
+          "height": 46.00,
+          "width": 252.00,
+          "x": 1296.16,
+          "y": 52.12,
+          "z": 20000.00
+        },
+        {
+          "config": "{\"name\":\"932e5437f5bf739ad806\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.4,\"width\":406.1338289962825,\"x\":122.9089219330855,\"y\":0,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Investment Opportunity to Under Development Projects\",\"textStyle\":{\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#000000\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"bfb481b57c01d2b3209d\"}",
+          "filters": "[]",
+          "height": 78.40,
+          "width": 406.13,
+          "x": 122.91,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"960275deb8a8ad8347f2\",\"layouts\":[{\"id\":0,\"position\":{\"height\":60.00000000000001,\"width\":575,\"x\":0,\"y\":11.000000000000039,\"z\":0,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"parentGroupName\":\"a774aa2406777d72da02\",\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 60.00,
+          "width": 575.00,
+          "x": 0.00,
+          "y": 11.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"963103689b760c0e8163\",\"layouts\":[{\"id\":0,\"position\":{\"x\":541.6666666666667,\"y\":536.6666666666667,\"z\":10000,\"width\":421.6666666666667,\"height\":60,\"tabOrder\":28000}}],\"singleVisualGroup\":{\"displayName\":\"Group 1\",\"groupMode\":0}}",
+          "height": 60.00,
+          "width": 421.67,
+          "x": 541.67,
+          "y": 536.67,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"966eddff45936bb55480\",\"layouts\":[{\"id\":0,\"position\":{\"height\":60.43333333333334,\"width\":452.77330083141214,\"x\":73.03283767038414,\"y\":406.70000000000005,\"z\":5000,\"tabOrder\":5000}}],\"singleVisualGroup\":{\"displayName\":\"grp_avg_conversion\",\"groupMode\":0},\"parentGroupName\":\"0c170846344df917db2b\"}",
+          "height": 60.43,
+          "width": 452.77,
+          "x": 73.03,
+          "y": 406.70,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"98af6dfd402c5b0d61ca\",\"layouts\":[{\"id\":0,\"position\":{\"x\":996,\"y\":46,\"z\":1000,\"width\":575,\"height\":58,\"tabOrder\":22000}}],\"singleVisualGroup\":{\"displayName\":\"grp_chart_channels\",\"groupMode\":0}}",
+          "height": 58.00,
+          "width": 575.00,
+          "x": 996.00,
+          "y": 46.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"9b03c890ca89d4409902\",\"layouts\":[{\"id\":0,\"position\":{\"x\":74.28571428571429,\"y\":7,\"z\":2000,\"width\":358.5714285714286,\"height\":42.85714285714286,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Investment Attraction\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"20pt\",\"color\":\"#000000\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"5D\"}}}}}]}},\"parentGroupName\":\"6e0edb0362d2668d2498\"}",
+          "filters": "[]",
+          "height": 42.86,
+          "width": 358.57,
+          "x": 74.29,
+          "y": 7.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"9f65d0cd22dc7bbe5699\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1332,\"y\":0,\"z\":2000,\"width\":218,\"height\":46,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"CRM inf_project.CRM_FormattedLoadDate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM campaign\",\"Type\":0},{\"Name\":\"c1\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c1\"}},\"Property\":\"CRM_FormattedLoadDate\"},\"Name\":\"CRM inf_project.CRM_FormattedLoadDate\",\"NativeReferenceName\":\"CRM_FormattedLoadDate\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"LOAD_DATE\"}},\"Function\":3}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Calibri'\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#000000'\"}}}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'card_date'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 46.00,
+          "width": 218.00,
+          "x": 1332.00,
+          "y": 0.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"9f892d51f364aa1a3780\",\"layouts\":[{\"id\":0,\"position\":{\"height\":74.06129934852683,\"width\":424.8611892473644,\"x\":0,\"y\":0,\"z\":1000,\"tabOrder\":0}}],\"singleVisualGroup\":{\"displayName\":\"Group 7\",\"groupMode\":0},\"parentGroupName\":\"71452cbb41d09c674d1f\"}",
+          "height": 74.06,
+          "width": 424.86,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"a32149e776c28ef98b57\",\"layouts\":[{\"id\":0,\"position\":{\"x\":998,\"y\":698,\"z\":19000,\"width\":552,\"height\":362,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"ERP STG_Conferences.Sector Name\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(ERP STG_Conferences.Conferences Organized)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"e\",\"Entity\":\"ERP STG_Conferences\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"e\"}},\"Property\":\"Sector Name\"},\"Name\":\"ERP STG_Conferences.Sector Name\",\"NativeReferenceName\":\"Sector Name\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"e\"}},\"Property\":\"Conferences Organized\"}},\"Function\":0},\"Name\":\"Sum(ERP STG_Conferences.Conferences Organized)\",\"NativeReferenceName\":\"Sum of Conferences Organized\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"e\"}},\"Property\":\"Conferences Organized\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#000000'\"}}}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"preferredCategoryWidth\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}}}],\"valueAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"invertAxis\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#007848'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Chemicals'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#53DC1F'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Medical Devices'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#487800'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Food Processing'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#9DC209'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Machinery & Equipment'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#00F0A8'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Metals'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#B2EC5D'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Pharma'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#3B7A57'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Automotive & Mobility'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#708238'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Building Materials'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ACE1AF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Aerospace'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#7B6085'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Business Enablement'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#007848'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Chemicals'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#00F0A8'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Metal'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#7B6085'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Business Enabled'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ACE1AF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Medical Devices'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#708238'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Food Processing'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ACE1AF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Aerospace'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#9DC209'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Machinery&Equipment'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#3B7A57'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Automotive & Mobility'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#3B7A57'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Pharma'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#708238'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Building Materials'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#007848'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"ERP STG_Conferences\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Automotive & Mobility'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#708238'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"ERP STG_Conferences\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Food Processing'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#9DC209'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"ERP STG_Conferences\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Machinery&Equipment'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#00F0A8'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"ERP STG_Conferences\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Metal'\"}}}}}]}}],\"labels\":[{\"properties\":{\"enableBackground\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"enableDetailDataLabel\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"backgroundColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#000000'\"}}}}},\"backgroundTransparency\":{\"expr\":{\"Literal\":{\"Value\":\"70L\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'right'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}},\"enableValueDataLabel\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"legend\":[{\"properties\":{\"position\":{\"expr\":{\"Literal\":{\"Value\":\"'LeftCenter'\"}}},\"showTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 362.00,
+          "width": 552.00,
+          "x": 998.00,
+          "y": 698.00,
+          "z": 19000.00
+        },
+        {
+          "config": "{\"name\":\"a455081c9d3d61b3167a\",\"layouts\":[{\"id\":0,\"position\":{\"height\":490.00000000000006,\"width\":575,\"x\":0,\"y\":0,\"z\":0,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ffffff'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#585454'\"}}}}}},\"selector\":{\"id\":\"default\"}}]}},\"parentGroupName\":\"0c170846344df917db2b\",\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 490.00,
+          "width": 575.00,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"a6ddd35050aeab61cf93\",\"layouts\":[{\"id\":0,\"position\":{\"x\":54,\"y\":1025,\"z\":22000,\"width\":325.8469290414108,\"height\":110,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Contribution Range:\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"14pt\"}}],\"horizontalTextAlignment\":\"center\"},{\"textRuns\":[{\"value\":\"1 - 3 Services -->Partial\",\"textStyle\":{\"fontSize\":\"14pt\",\"color\":\"#11e141\"}}],\"horizontalTextAlignment\":\"center\"},{\"textRuns\":[{\"value\":\"4- 6 Services -->Medium\",\"textStyle\":{\"fontSize\":\"14pt\",\"color\":\"#73361c\"}}],\"horizontalTextAlignment\":\"center\"},{\"textRuns\":[{\"value\":\"6+ Services -->High\",\"textStyle\":{\"fontSize\":\"14pt\"}}],\"horizontalTextAlignment\":\"center\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 110.00,
+          "width": 325.85,
+          "x": 54.00,
+          "y": 1025.00,
+          "z": 22000.00
+        },
+        {
+          "config": "{\"name\":\"a774aa2406777d72da02\",\"layouts\":[{\"id\":0,\"position\":{\"x\":998,\"y\":615,\"z\":17000,\"width\":575,\"height\":83.33333333333334,\"tabOrder\":21000}}],\"singleVisualGroup\":{\"displayName\":\"grp_chart_channels\",\"groupMode\":0}}",
+          "height": 83.33,
+          "width": 575.00,
+          "x": 998.00,
+          "y": 615.00,
+          "z": 17000.00
+        },
+        {
+          "config": "{\"name\":\"a967d23507d477c89a83\",\"layouts\":[{\"id\":0,\"position\":{\"height\":60,\"width\":106.31313131313132,\"x\":0,\"y\":0,\"z\":0,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"CRM inf_project.Avg_Service_Provided_NIDC_Level\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Avg_Service_Provided_NIDC_Level\"},\"Name\":\"CRM inf_project.Avg_Service_Provided_NIDC_Level\",\"NativeReferenceName\":\"Avg_Service_Provided_NIDC_Level\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Avg_Service_Provided_NIDC_Level\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"preserveWhitespace\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}]}},\"parentGroupName\":\"c9dafd199268b964cdfb\"}",
+          "filters": "[]",
+          "height": 60.00,
+          "width": 106.31,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"a99a41dadcef0c0fa4cc\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.4,\"width\":101.53345724907062,\"x\":16.03159851301115,\"y\":0,\"z\":1000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"CRM inf_project.Pct_Development_to_Establishment\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Pct_Development_to_Establishment\"},\"Name\":\"CRM inf_project.Pct_Development_to_Establishment\",\"NativeReferenceName\":\"Pct_Development_to_Establishment\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Pct_Development_to_Establishment\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"preserveWhitespace\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#000000'\"}}}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}]}},\"parentGroupName\":\"4fb19fd1c38963bb6d77\"}",
+          "filters": "[]",
+          "height": 78.40,
+          "width": 101.53,
+          "x": 16.03,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"aa2dadbdb476e9090011\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1000.944157718367,\"y\":696.7003399946187,\"z\":11000,\"width\":576.0829684710026,\"height\":441.06352273561134,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ffffff'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#585454'\"}}}}}},\"selector\":{\"id\":\"default\"}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 441.06,
+          "width": 576.08,
+          "x": 1000.94,
+          "y": 696.70,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"afc4726491a50d7d6ca5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":516,\"y\":712,\"z\":16000,\"width\":384,\"height\":56,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Contribution at Sector Level\",\"textStyle\":{\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#000000\"}}],\"horizontalTextAlignment\":\"center\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 56.00,
+          "width": 384.00,
+          "x": 516.00,
+          "y": 712.00,
+          "z": 16000.00
+        },
+        {
+          "config": "{\"name\":\"b8c00a1e91208d021b3f\",\"layouts\":[{\"id\":0,\"position\":{\"height\":60.43333333333334,\"width\":111.50469356815013,\"x\":0,\"y\":0,\"z\":0,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"CRM inf_project.Avg_Project_Transition_Rate_CenterLevel\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Avg_Project_Transition_Rate_CenterLevel\"},\"Name\":\"CRM inf_project.Avg_Project_Transition_Rate_CenterLevel\",\"NativeReferenceName\":\"Avg_Project_Transition_Rate_CenterLevel\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Avg_Project_Transition_Rate_CenterLevel\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"preserveWhitespace\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}]}},\"parentGroupName\":\"966eddff45936bb55480\"}",
+          "filters": "[]",
+          "height": 60.43,
+          "width": 111.50,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"b9fc69c2124ebe752ae8\",\"layouts\":[{\"id\":0,\"position\":{\"height\":65.17394342670362,\"width\":98.56598942677364,\"x\":0,\"y\":0,\"z\":1000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"FormattedProject.Projects_With_Less_Than_3_Services\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Projects_With_1_to_3_Services\"},\"Name\":\"FormattedProject.Projects_With_Less_Than_3_Services\",\"NativeReferenceName\":\"Projects_With_1_to_3_Services\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Projects_With_1_to_3_Services\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"25D\"}}},\"preserveWhitespace\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#252423'\"}}}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}]}},\"parentGroupName\":\"9f892d51f364aa1a3780\"}",
+          "filters": "[]",
+          "height": 65.17,
+          "width": 98.57,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"baab99134d65e3dc1757\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":629.3571428571429,\"z\":28000,\"width\":74.28571428571429,\"height\":52.85714285714286,\"tabOrder\":19000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"aftercare8458696019689114.png\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 52.86,
+          "width": 74.29,
+          "x": 0.00,
+          "y": 629.36,
+          "z": 28000.00
+        },
+        {
+          "config": "{\"name\":\"bb43e5e5710255d1f6fd\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.4,\"width\":529.042750929368,\"x\":0,\"y\":0.23445984660882233,\"z\":0,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}},\"roundEdge\":{\"expr\":{\"Literal\":{\"Value\":\"10L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"95D\"}}},\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ffffff'\"}}}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"parentGroupName\":\"bfb481b57c01d2b3209d\",\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 78.40,
+          "width": 529.04,
+          "x": 0.00,
+          "y": 0.23,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"bfb481b57c01d2b3209d\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.63445984660883,\"width\":529.042750929368,\"x\":21.37546468401487,\"y\":11.994459846608821,\"z\":1000,\"tabOrder\":1000}}],\"singleVisualGroup\":{\"displayName\":\"grp_under_dev\",\"groupMode\":0},\"parentGroupName\":\"0c170846344df917db2b\"}",
+          "height": 78.63,
+          "width": 529.04,
+          "x": 21.38,
+          "y": 11.99,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"c10a034dbd2e4f930443\",\"layouts\":[{\"id\":0,\"position\":{\"x\":74.28571428571429,\"y\":5,\"z\":1000,\"width\":568.5714285714286,\"height\":48.57142857142858,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Center's Contribution to Investment Projects\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"20pt\",\"color\":\"#000000\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"5D\"}}}}}]}},\"parentGroupName\":\"f32adf6f4c9e4652638d\"}",
+          "filters": "[]",
+          "height": 48.57,
+          "width": 568.57,
+          "x": 74.29,
+          "y": 5.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"c1b0bc45a0967fd49f63\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.4,\"width\":529.042750929368,\"x\":0,\"y\":0.23445984660882233,\"z\":0,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}},\"roundEdge\":{\"expr\":{\"Literal\":{\"Value\":\"10L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"95D\"}}},\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ffffff'\"}}}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ffffff'\"}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"parentGroupName\":\"443439a7104f2877bddf\",\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 78.40,
+          "width": 529.04,
+          "x": 0.00,
+          "y": 0.23,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"c6d2a06a074cdb6ee169\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":120,\"z\":0,\"width\":970,\"height\":492,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#585454'\"}}}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 492.00,
+          "width": 970.00,
+          "x": 10.00,
+          "y": 120.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"c9dafd199268b964cdfb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":541.6666666666667,\"y\":1060,\"z\":15000,\"width\":424.33333333333326,\"height\":60,\"tabOrder\":29000}}],\"singleVisualGroup\":{\"displayName\":\"grp_avg_conversion\",\"groupMode\":0}}",
+          "height": 60.00,
+          "width": 424.33,
+          "x": 541.67,
+          "y": 1060.00,
+          "z": 15000.00
+        },
+        {
+          "config": "{\"name\":\"cdfaa84386bef7116fb3\",\"layouts\":[{\"id\":0,\"position\":{\"height\":65.17394342670362,\"width\":98.56598942677364,\"x\":0,\"y\":0,\"z\":1000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"CRM inf_project.Projects_With_4_to_6_Services\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Projects_With_4_to_6_Services\"},\"Name\":\"CRM inf_project.Projects_With_4_to_6_Services\",\"NativeReferenceName\":\"Projects_With_4_to_6_Services\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Projects_With_4_to_6_Services\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"25D\"}}},\"preserveWhitespace\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#252423'\"}}}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}]}},\"parentGroupName\":\"d3452177100b8791b90c\"}",
+          "filters": "[]",
+          "height": 65.17,
+          "width": 98.57,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"cf414dcb35db09aeee2d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1058.5524545654673,\"y\":1060.3527138419392,\"z\":21500,\"width\":106.2152973118411,\"height\":59.40855612357214,\"tabOrder\":20000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Conference.Total_conference\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"e\",\"Entity\":\"ERP STG_Conferences\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"e\"}},\"Property\":\"Total_conference\"},\"Name\":\"Conference.Total_conference\",\"NativeReferenceName\":\"Total_conference\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"e\"}},\"Property\":\"Total_conference\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"preserveWhitespace\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 59.41,
+          "width": 106.22,
+          "x": 1058.55,
+          "y": 1060.35,
+          "z": 21500.00
+        },
+        {
+          "config": "{\"name\":\"cfdfb2f13c5c75695a76\",\"layouts\":[{\"id\":0,\"position\":{\"height\":46.33333333333326,\"width\":252,\"x\":0,\"y\":0,\"z\":29001,\"tabOrder\":20001}}],\"singleVisualGroup\":{\"displayName\":\"Group 5\",\"groupMode\":0},\"parentGroupName\":\"540c450428458b2e2aba\"}",
+          "height": 46.33,
+          "width": 252.00,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 29001.00
+        },
+        {
+          "config": "{\"name\":\"d2fa6568b9794c08c6f0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1292.4683396971814,\"y\":635.4915245945747,\"z\":26000,\"width\":48.60700046474084,\"height\":43.2062226353252,\"tabOrder\":17000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Picture19484998259030206.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 43.21,
+          "width": 48.61,
+          "x": 1292.47,
+          "y": 635.49,
+          "z": 26000.00
+        },
+        {
+          "config": "{\"name\":\"d3452177100b8791b90c\",\"layouts\":[{\"id\":0,\"position\":{\"height\":74.06129934852683,\"width\":424.8611892473644,\"x\":0,\"y\":79.98620329640899,\"z\":0,\"tabOrder\":1000}}],\"singleVisualGroup\":{\"displayName\":\"Group 7\",\"groupMode\":0},\"parentGroupName\":\"71452cbb41d09c674d1f\"}",
+          "height": 74.06,
+          "width": 424.86,
+          "x": 0.00,
+          "y": 79.99,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"db8153c887ee9083d679\",\"layouts\":[{\"id\":0,\"position\":{\"x\":586.6666666666667,\"y\":145,\"z\":9000,\"width\":300,\"height\":55,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"High Performing Sectors\",\"textStyle\":{\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#000000\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 55.00,
+          "width": 300.00,
+          "x": 586.67,
+          "y": 145.00,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"dff09e1bba70feb47e0f\",\"layouts\":[{\"id\":0,\"position\":{\"height\":60,\"width\":133.74285191894322,\"x\":0,\"y\":0,\"z\":0,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"CRM inf_project.TotalInvestment_Year\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"TotalInvestment_Year\"},\"Name\":\"CRM inf_project.TotalInvestment_Year\",\"NativeReferenceName\":\"TotalInvestment_Year\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"TotalInvestment_Year\"}}}]},\"columnProperties\":{\"CRM inf_project.TotalInvestment_Year\":{\"formatString\":\"G\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"18D\"}}},\"preserveWhitespace\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}]}},\"parentGroupName\":\"963103689b760c0e8163\"}",
+          "filters": "[{\"name\":\"ce8cdf0306627cb1682a\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"ExcludeDroppedProjects\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"ExcludeDroppedProjects\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"true\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":1,\"objects\":{}}]",
+          "height": 60.00,
+          "width": 133.74,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"e3724217d47eeae20172\",\"layouts\":[{\"id\":0,\"position\":{\"height\":74.06129934852683,\"width\":330.6702652161091,\"x\":94.19092403125532,\"y\":0,\"z\":0,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Projects with Medium Contribution\",\"textStyle\":{\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#73361c\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"d3452177100b8791b90c\"}",
+          "filters": "[]",
+          "height": 74.06,
+          "width": 330.67,
+          "x": 94.19,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"e681346ae5e49a389b1c\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.4,\"width\":406.1338289962825,\"x\":122.9089219330855,\"y\":0,\"z\":2000,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Under Development to Under Establishment Projects\",\"textStyle\":{\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#000000\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"4fb19fd1c38963bb6d77\"}",
+          "filters": "[]",
+          "height": 78.40,
+          "width": 406.13,
+          "x": 122.91,
+          "y": 0.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"f15d977aacdec4744f3b\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.4,\"width\":529.042750929368,\"x\":0,\"y\":0.23445984660882233,\"z\":0,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}},\"roundEdge\":{\"expr\":{\"Literal\":{\"Value\":\"10L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"95D\"}}},\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ffffff'\"}}}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ffffff'\"}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"parentGroupName\":\"4fb19fd1c38963bb6d77\",\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 78.40,
+          "width": 529.04,
+          "x": 0.00,
+          "y": 0.23,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"f32adf6f4c9e4652638d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":628,\"z\":13000,\"width\":979.9999999999999,\"height\":60,\"tabOrder\":24000}}],\"singleVisualGroup\":{\"displayName\":\"Group 2\",\"groupMode\":0}}",
+          "height": 60.00,
+          "width": 980.00,
+          "x": 0.00,
+          "y": 628.00,
+          "z": 13000.00
+        },
+        {
+          "config": "{\"name\":\"f3d8f6475cbbe0dcee53\",\"layouts\":[{\"id\":0,\"position\":{\"x\":154,\"y\":0,\"z\":2000,\"width\":98,\"height\":46,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"40 Bn\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Calibri\",\"fontSize\":\"20pt\",\"color\":\"#000000\"}}],\"horizontalTextAlignment\":\"center\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"5D\"}}}}}]}},\"parentGroupName\":\"faa6f9de80c8ac90f8da\"}",
+          "filters": "[]",
+          "height": 46.00,
+          "width": 98.00,
+          "x": 154.00,
+          "y": 0.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"faa6f9de80c8ac90f8da\",\"layouts\":[{\"id\":0,\"position\":{\"height\":46,\"width\":252,\"x\":656,\"y\":8,\"z\":19002,\"tabOrder\":2000}}],\"singleVisualGroup\":{\"displayName\":\"Group 3\",\"groupMode\":0},\"parentGroupName\":\"6e0edb0362d2668d2498\"}",
+          "height": 46.00,
+          "width": 252.00,
+          "x": 656.00,
+          "y": 8.00,
+          "z": 19002.00
+        },
+        {
+          "config": "{\"name\":\"fb6ce1cba962385e9732\",\"layouts\":[{\"id\":0,\"position\":{\"x\":19.802852041190715,\"y\":711.1024142063939,\"z\":14000,\"width\":408.65885575911744,\"height\":57.60829684710026,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Services Provided across NIDC Sectors\",\"textStyle\":{\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#000000\"}}],\"horizontalTextAlignment\":\"center\"}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 57.61,
+          "width": 408.66,
+          "x": 19.80,
+          "y": 711.10,
+          "z": 14000.00
+        },
+        {
+          "config": "{\"name\":\"fc76ae073539efd5ab5d\",\"layouts\":[{\"id\":0,\"position\":{\"height\":74.06129934852683,\"width\":330.6702652161091,\"x\":94.19092403125532,\"y\":0,\"z\":0,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Projects with Partial Contribution\",\"textStyle\":{\"fontFamily\":\"Calibri\",\"fontSize\":\"18pt\",\"color\":\"#0ead10\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'lbl_header_kopi_target'\"}}}}}],\"general\":[{\"properties\":{\"keepLayerOrder\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}]}},\"parentGroupName\":\"9f892d51f364aa1a3780\"}",
+          "filters": "[]",
+          "height": 74.06,
+          "width": 330.67,
+          "x": 94.19,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"fd2e67df1df9af0252ef\",\"layouts\":[{\"id\":0,\"position\":{\"x\":426,\"y\":760,\"z\":6000,\"width\":564,\"height\":278,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"pieChart\",\"projections\":{\"Category\":[{\"queryRef\":\"CRM inf_project.inf_SectorName\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(CRM inf_project.TotalServicesProvided)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"inf_SectorName\"},\"Name\":\"CRM inf_project.inf_SectorName\",\"NativeReferenceName\":\"inf_SectorName\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"TotalServicesProvided\"}},\"Function\":0},\"Name\":\"Sum(CRM inf_project.TotalServicesProvided)\",\"NativeReferenceName\":\"Sum of TotalServicesProvided\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"TotalServicesProvided\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"labelStyle\":{\"expr\":{\"Literal\":{\"Value\":\"'Percent of total'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}}},{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"legend\":[{\"properties\":{\"position\":{\"expr\":{\"Literal\":{\"Value\":\"'LeftCenter'\"}}},\"showTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#007848'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Chemicals'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#53DC1F'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Medical Devices'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#487800'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Food Processing'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#9DC209'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Machinery & Equipment'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#00F0A8'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Metals'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#B2EC5D'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Pharma'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#3B7A57'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Automotive & Mobility'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#708238'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Building Materials'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ACE1AF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Aerospace'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#7B6085'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"FormattedProject\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Business Enablement'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#007848'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Chemicals'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#00F0A8'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Metal'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#7B6085'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Business Enabled'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ACE1AF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Medical Devices'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#708238'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Food Processing'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ACE1AF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Aerospace'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#9DC209'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Machinery&Equipment'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#3B7A57'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Automotive & Mobility'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#3B7A57'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Pharma'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#708238'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Conference\"}},\"Property\":\"Sector Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Building Materials'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#9DC209'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Machinery & Equipment'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#3B7A57'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Automotive & Mobility'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#007848'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Chemicals'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#00F0A8'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Metals'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#708238'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Food Processing'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ACE1AF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Medical Devices'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#7B6085'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Business Enablement'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#ACE1AF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Aerospace'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#708238'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"inf_SectorName\"}},\"Right\":{\"Literal\":{\"Value\":\"'Building Materials'\"}}}}}]}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[{\"name\":\"79b819fad70d2663a554\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"ExcludeDroppedProjects\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"ExcludeDroppedProjects\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"true\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":1,\"objects\":{}},{\"name\":\"ea29c3992f7b6d316bb1\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"ServiceProvidedThisYearOrBlank\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"ServiceProvidedThisYearOrBlank\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"true\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":1,\"objects\":{}},{\"name\":\"9dcad6b760da40c4052a\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"CRM inf_project\"}},\"Property\":\"CreatedOn\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"CreatedOn\"}},\"Right\":{\"DateSpan\":{\"Expression\":{\"Literal\":{\"Value\":\"datetime'2024-01-01T00:00:00'\"}},\"TimeUnit\":5}}}}}]},\"type\":\"Advanced\",\"howCreated\":1}]",
+          "height": 278.00,
+          "width": 564.00,
+          "x": 426.00,
+          "y": 760.00,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"fea5aeaa77edc614942c\",\"layouts\":[{\"id\":0,\"position\":{\"height\":78.4,\"width\":101.53345724907062,\"x\":16.03159851301115,\"y\":0.23445984660882233,\"z\":2000,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"CRM inf_project.CRM_PRojectsUnderDev%\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"CRM inf_project\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Pct_Opportunity_to_Development\"},\"Name\":\"CRM inf_project.CRM_PRojectsUnderDev%\",\"NativeReferenceName\":\"Pct_Opportunity_to_Development\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Pct_Opportunity_to_Development\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"preserveWhitespace\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#000000'\"}}}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#a0cc54'\"}}}}}}}]}},\"parentGroupName\":\"bfb481b57c01d2b3209d\"}",
+          "filters": "[]",
+          "height": 78.40,
+          "width": 101.53,
+          "x": 16.03,
+          "y": 0.23,
+          "z": 2000.00
+        }
+      ],
+      "width": 1600.00
+    }
+  ],
+  "theme": "Bloom"
+}
